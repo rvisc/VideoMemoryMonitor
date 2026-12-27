@@ -1,0 +1,8 @@
+# La pagina pubblica di VideoMemoryMonitor: https://rvisc.github.io/VideoMemoryMonitor/
+
+# Uguale al titolo di README.md, altrimenti il tema Primer disegna una seconda intestazione.
+title: VideoMemoryMonitor
+description: Scopri quali programmi occupano la memoria della scheda video
+
+# Il nome del tema serve anche ad assets/css/style.scss, che lo importa.
+theme: jekyll-theme-primer
